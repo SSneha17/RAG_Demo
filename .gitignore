@@ -1,0 +1,20 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+#File to ignore
+search.py
+data_loader.py
+embeddings.py
+Basic_Example.ipynb
+simpleTextExample.py
+
+
