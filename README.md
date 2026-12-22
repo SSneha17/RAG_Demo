@@ -113,7 +113,7 @@ GEMINI_API_KEY=your-gemini-api-key
  
 ---
  
-## 🧠 Concepts you'll learn
+## 🧠 Concepts covered
  
 - **Chunking strategy:** why chunk size and overlap matter for retrieval quality
 - **Embeddings:** representing meaning as vectors with Sentence-Transformers
